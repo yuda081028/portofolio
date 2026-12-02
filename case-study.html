@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101a27">
-  <meta name="description" content="Studi kasus evaluasi informasi dan navigasi website sekolah berdasarkan sepuluh tugas pencarian.">
-  <title>Evaluasi Website Sekolah — Studi Kasus Yuda</title>
+  <meta name="description" content="Studi kasus usability testing website SMAN 1 Lembang menggunakan Single Ease Question (SEQ), dengan lima responden dan sepuluh tugas.">
+  <title>Usability Testing Website SMAN 1 Lembang — Studi Kasus Yuda</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,139 +22,324 @@
     <aside class="case-rail" aria-label="Daftar isi studi kasus">
       <p>DALAM STUDI INI</p>
       <nav>
-        <a class="rail-link is-current" href="#overview"><span>01</span> Overview</a>
-        <a class="rail-link" href="#problem"><span>02</span> Masalah</a>
-        <a class="rail-link" href="#findings"><span>03</span> Findings</a>
-        <a class="rail-link" href="#recommendations"><span>04</span> Rekomendasi</a>
-        <a class="rail-link" href="#comparison"><span>05</span> Before / After</a>
-        <a class="rail-link" href="#takeaway"><span>06</span> Penutup</a>
+        <a class="rail-link is-current" href="#background"><span>01</span> Latar belakang</a>
+        <a class="rail-link" href="#method"><span>02</span> Metode SEQ</a>
+        <a class="rail-link" href="#evidence"><span>03</span> Bukti testing</a>
+        <a class="rail-link" href="#findings"><span>04</span> Hasil &amp; temuan</a>
+        <a class="rail-link" href="#solutions"><span>05</span> Solusi</a>
+        <a class="rail-link" href="#priority"><span>06</span> Prioritas</a>
+        <a class="rail-link" href="#design"><span>07</span> Mockup &amp; prototype</a>
+        <a class="rail-link" href="#retest"><span>08</span> Pengujian ulang</a>
+        <a class="rail-link" href="#conclusion"><span>09</span> Penutup</a>
       </nav>
-      <div class="rail-note"><span></span> RINGKASAN EVALUASI</div>
+      <div class="rail-note"><span></span> LAPORAN SEQ / 10 TUGAS</div>
     </aside>
 
     <main class="case-main">
-      <section class="case-hero" id="overview" aria-labelledby="case-title">
+      <section class="case-hero" id="background" aria-labelledby="case-title">
         <div class="hero-copy">
-          <p class="case-kicker"><span>CASE STUDY</span><i></i> UX REVIEW / WEBSITE SEKOLAH</p>
-          <h1 id="case-title">Membuat informasi sekolah lebih <em>mudah ditemukan.</em></h1>
-          <p class="hero-intro">Sebuah tinjauan terhadap cara pengguna menemukan informasi penting di website sekolah, dari sejarah dan fasilitas hingga PPDB dan direktori.</p>
-          <a class="hero-jump" href="#findings">Jelajahi temuan <span aria-hidden="true">↓</span></a>
+          <p class="case-kicker"><span>CASE STUDY</span><i></i> USABILITY TESTING / WEBSITE SEKOLAH</p>
+          <h1 id="case-title">Membantu pengguna menemukan informasi <em>lebih mudah.</em></h1>
+          <p class="hero-intro">Evaluasi website SMAN 1 Lembang melalui sepuluh tugas pencarian. Laporan mencatat nilai rata-rata SEQ 5,8 dari 7, dengan area perbaikan pada jalur navigasi dan visibilitas informasi.</p>
+          <a class="hero-jump" href="#method">Lihat metode &amp; hasil <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-art" aria-label="Sepuluh tugas evaluasi dengan skor dari 5,6 hingga 6,4">
-          <div class="art-topline"><span>INFORMASI</span><span>NAVIGASI</span></div>
-          <div class="art-route route-a"><i></i><b>PPDB</b><span>Data pendaftar</span><i></i></div>
-          <div class="art-route route-b"><i></i><b>SEKOLAH</b><span>Fasilitas &amp; sejarah</span><i></i></div>
-          <div class="art-route route-c"><i></i><b>DIREKTORI</b><span>Guru, siswa &amp; alumni</span><i></i></div>
+        <div class="hero-art" aria-label="Ringkasan pengujian: lima responden, sepuluh tugas, nilai rata-rata 5,8 dari 7">
+          <div class="art-topline"><span>OBJEK / SMAN 1 LEMBANG</span><span>METODE / SEQ</span></div>
+          <div class="art-route route-a"><i></i><b>PPDB</b><span>Informasi &amp; data pendaftar</span><i></i></div>
+          <div class="art-route route-b"><i></i><b>SEKOLAH</b><span>Sejarah, visi, fasilitas</span><i></i></div>
+          <div class="art-route route-c"><i></i><b>DIREKTORI</b><span>Guru, peserta didik, alumni</span><i></i></div>
           <div class="art-coordinate">10 <span>TUGAS</span></div>
-          <div class="art-foot"><span>SKOR TERCATAT</span><strong>5,6 <i>—</i> 6,4</strong></div>
+          <div class="art-foot"><span>5 RESPONDEN · SKALA 1–7</span><strong>5,8 <i>/ 7</i></strong></div>
         </div>
-        <div class="hero-bottomline"><span>RINGKASAN TEMUAN &amp; REKOMENDASI</span><span>01 — 06</span></div>
+        <div class="hero-bottomline"><span>HASIL PENGUJIAN &amp; RENCANA PERBAIKAN</span><span>01 — 09</span></div>
       </section>
 
-      <section class="overview-section content-section" aria-labelledby="overview-heading">
-        <div class="section-label"><span>01</span><span>OVERVIEW</span></div>
+      <section class="overview-section content-section" aria-labelledby="background-heading">
+        <div class="section-label"><span>01</span><span>LATAR BELAKANG PROJECT</span></div>
         <div class="overview-grid">
           <div>
-            <h2 id="overview-heading">Konten tersedia.<br><em>Jalurnya bisa lebih jelas.</em></h2>
-            <p class="large-copy">Sepuluh tugas pencarian meninjau seberapa mudah informasi sekolah ditemukan dan dipahami.</p>
+            <h2 id="background-heading">Informasinya ada.<br><em>Apakah mudah ditemukan?</em></h2>
+            <p class="large-copy">Website sekolah memuat banyak kebutuhan informasi, mulai dari profil dan fasilitas hingga PPDB dan direktori.</p>
           </div>
           <div class="overview-description">
-            <p>Ringkasan menunjukkan bahwa sebagian besar informasi dapat ditemukan. Namun, beberapa bagian masih membutuhkan navigasi yang lebih tegas, lokasi yang lebih terlihat, dan struktur penyajian yang lebih konsisten.</p>
-            <p>Fokus evaluasi mencakup informasi sekolah, PPDB, direktori, serta galeri foto, video, dan kegiatan.</p>
+            <p>Project ini mengevaluasi kemudahan pengguna saat mencari informasi di website SMAN 1 Lembang. Sepuluh skenario tugas digunakan untuk melihat bagian mana yang mudah ditemukan dan jalur mana yang masih membingungkan atau dapat dipersingkat.</p>
+            <p>Peran saya adalah merancang ulang letak menu navigasi berdasarkan rekomendasi perbaikan, dengan tujuan membantu pengguna memakai website dan menemukan informasi dengan lebih mudah.</p>
             <div class="metadata">
-              <div><small>CAKUPAN</small><strong>10 tugas pencarian</strong></div>
-              <div><small>FOKUS</small><strong>Temuan &amp; rekomendasi UX</strong></div>
-              <div><small>SUMBER</small><strong>Ringkasan pada materi yang diberikan</strong></div>
+              <div><small>OBJEK</small><strong>Website SMAN 1 Lembang</strong></div>
+              <div><small>RESPONDEN</small><strong>5 orang</strong></div>
+              <div><small>PERAN</small><strong>Redesign letak menu navigasi</strong></div>
+              <div><small>TUJUAN</small><strong>Memudahkan penggunaan website</strong></div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="problem-section content-section" id="problem" aria-labelledby="problem-heading">
-        <div class="section-label"><span>02</span><span>THE CHALLENGE</span></div>
+      <section class="problem-section content-section" id="method" aria-labelledby="method-heading">
+        <div class="section-label"><span>02</span><span>METODE PENGUJIAN / SEQ</span></div>
         <div class="problem-grid">
-          <h2 id="problem-heading">Menemukan informasi<br><em>tidak seharusnya menebak.</em></h2>
+          <h2 id="method-heading">Satu pertanyaan<br><em>setelah setiap tugas.</em></h2>
           <div>
-            <p>Pengguna perlu berpindah dari menu ke halaman yang tepat untuk menemukan informasi tertentu. Pada materi evaluasi, informasi PPDB, data pendaftar, hasil seleksi, dan direktori termasuk bagian yang jalur akses atau penamaannya masih dapat diperjelas.</p>
-            <div class="problem-callout"><span class="callout-mark" aria-hidden="true">“</span><p>Tantangannya bukan sekadar menambah informasi, tetapi membuat letak, nama, dan susunannya mudah dipahami sejak awal.</p></div>
+            <p>Pengujian menggunakan SEQ (Single Ease Question). Setelah menyelesaikan setiap skenario, responden memberi nilai tentang kemudahan tugas pada skala 1–7. Nilai tiap tugas kemudian dirata-ratakan dan dibandingkan dengan batas kelulusan 5,5 yang digunakan dalam laporan.</p>
+            <div class="problem-callout"><span class="callout-mark" aria-hidden="true">i</span><p>SEQ adalah Single Ease Question. Istilah “System Usability Scale” pada laporan sumber merujuk pada SUS, bukan SEQ.</p></div>
           </div>
         </div>
-        <div class="focus-strip"><span>AREA YANG DITINJAU</span><span>Informasi sekolah</span><i></i><span>PPDB</span><i></i><span>Direktori</span><i></i><span>Galeri</span></div>
+        <div class="seq-scale" aria-label="Skala SEQ satu sampai tujuh">
+          <div class="seq-scale-heading"><span>SKALA KEMUDAHAN TUGAS</span><span>BATAS LULUS: 5,5</span></div>
+          <div class="seq-scale-points">
+            <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+          </div>
+          <div class="seq-scale-caption"><span>Sangat sulit</span><span>Sangat mudah</span></div>
+        </div>
+        <div class="focus-strip"><span>RESPONDEN DALAM LAPORAN</span><span>5 orang</span><i></i><span>10 skenario tugas</span><i></i><span>Skala 1–7</span><i></i><span>Rata-rata per tugas</span></div>
+        <div class="workflow-strip" aria-label="Alur pengerjaan project">
+          <div><span>01</span><strong>Jalankan skenario</strong><small>Responden menyelesaikan 10 task</small></div>
+          <i aria-hidden="true">→</i>
+          <div><span>02</span><strong>Beri nilai SEQ</strong><small>Nilai kemudahan tiap task</small></div>
+          <i aria-hidden="true">→</i>
+          <div><span>03</span><strong>Wawancara</strong><small>Kumpulkan konteks pengalaman</small></div>
+          <i aria-hidden="true">→</i>
+          <div><span>04</span><strong>Analisis &amp; redesign</strong><small>Susun perbaikan navigasi</small></div>
+        </div>
+      </section>
+
+      <section class="evidence-section content-section" id="evidence" aria-labelledby="evidence-heading">
+        <div class="section-label"><span>03</span><span>BUKTI PELAKSANAAN</span></div>
+        <div class="evidence-grid">
+          <div>
+            <h2 id="evidence-heading">Proses pengujian<br><em>didukung dokumentasi.</em></h2>
+            <p class="large-copy">Dokumentasi video pelaksanaan dan foto formulir wawancara tersedia melalui folder Drive. Rekap nilai dan analisis sepuluh tugas bersumber dari laporan usability testing.</p>
+          </div>
+          <div class="evidence-card">
+            <span class="evidence-status">DOKUMENTASI PENGUJIAN</span>
+            <strong>Bukti pelaksanaan</strong>
+            <p>Folder dokumentasi untuk meninjau proses dan materi pengujian:</p>
+            <div class="evidence-link-list">
+              <a href="https://drive.google.com/drive/folders/1kxNkufCdnDjEiXqAoUQlPdgP6iRFcCzD" target="_blank" rel="noopener noreferrer"><span>01</span><b>Lihat video pelaksanaan testing</b><i aria-hidden="true">↗</i></a>
+              <a href="https://drive.google.com/drive/folders/1ZFZDNAxUR2LbZdjd4D5y5wIbqqPSnUbQ" target="_blank" rel="noopener noreferrer"><span>02</span><b>Lihat foto formulir wawancara</b><i aria-hidden="true">↗</i></a>
+            </div>
+            <small>Izin publikasi dokumentasi telah dikonfirmasi. Folder mungkin meminta akses sesuai pengaturan Google Drive.</small>
+          </div>
+        </div>
       </section>
 
       <section class="findings-section content-section" id="findings" aria-labelledby="findings-heading">
-        <div class="section-label"><span>03</span><span>FINDINGS</span></div>
+        <div class="section-label"><span>04</span><span>REKAP NILAI &amp; TEMUAN</span></div>
         <div class="findings-heading">
-          <div><h2 id="findings-heading">Sepuluh tugas.<br><em>Sepuluh titik temu.</em></h2><p>Skor dan ringkasan berikut mengikuti materi yang diberikan.</p></div>
-          <div class="score-range"><small>RENTANG SKOR TERCATAT</small><strong>5,6 <span>—</span> 6,4</strong></div>
+          <div><h2 id="findings-heading">Semua tugas lulus.<br><em>Beberapa jalur masih bisa dirapikan.</em></h2><p>Nilai dan interpretasi mengikuti laporan hasil usability testing.</p></div>
+          <div class="score-range"><small>RATA-RATA SEQ</small><strong>5,8 <span>/ 7</span></strong></div>
         </div>
-        <div class="finding-list">
-          <article class="finding-row"><span class="finding-number">01</span><div class="finding-title"><h3>Sejarah Berdirinya Sekolah</h3><span>INFORMASI SEKOLAH</span></div><p>Informasi sejarah cukup mudah ditemukan, tetapi navigasinya masih dapat dibuat lebih jelas.</p><strong class="finding-score">5,6</strong></article>
-          <article class="finding-row"><span class="finding-number">02</span><div class="finding-title"><h3>Visi dan Misi</h3><span>INFORMASI SEKOLAH</span></div><p>Informasi visi dan misi sangat mudah ditemukan dan penyajiannya jelas.</p><strong class="finding-score finding-score-high">6,4</strong></article>
-          <article class="finding-row"><span class="finding-number">03</span><div class="finding-title"><h3>Maskot Sekolah</h3><span>IDENTITAS SEKOLAH</span></div><p>Informasi maskot cukup mudah ditemukan, namun letak informasinya masih dapat diperjelas.</p><strong class="finding-score">5,8</strong></article>
-          <article class="finding-row"><span class="finding-number">04</span><div class="finding-title"><h3>Fasilitas Sekolah</h3><span>INFORMASI SEKOLAH</span></div><p>Fasilitas dapat ditemukan, tetapi struktur penyajiannya masih dapat ditingkatkan.</p><strong class="finding-score">5,6</strong></article>
-          <article class="finding-row"><span class="finding-number">05</span><div class="finding-title"><h3>Informasi PPDB</h3><span>PENERIMAAN PESERTA DIDIK</span></div><p>Informasi cukup mudah ditemukan melalui menu PPDB, tetapi aksesnya masih dapat dipersingkat.</p><strong class="finding-score">5,8</strong></article>
-          <article class="finding-row"><span class="finding-number">06</span><div class="finding-title"><h3>Data Pendaftar PPDB</h3><span>PENERIMAAN PESERTA DIDIK</span></div><p>Data cukup mudah ditemukan, namun navigasi menuju informasi tersebut perlu diperjelas.</p><strong class="finding-score">5,6</strong></article>
-          <article class="finding-row"><span class="finding-number">07</span><div class="finding-title"><h3>Hasil PPDB Tahap 1</h3><span>PENERIMAAN PESERTA DIDIK</span></div><p>Hasil mudah ditemukan, tetapi lokasi informasinya masih dapat dibuat lebih terlihat.</p><strong class="finding-score">5,6</strong></article>
-          <article class="finding-row"><span class="finding-number">08</span><div class="finding-title"><h3>Direktori Guru dan Tenaga Kependidikan</h3><span>DIREKTORI</span></div><p>Informasi cukup mudah ditemukan, namun akses dan penamaan menu dapat diperjelas.</p><strong class="finding-score">5,6</strong></article>
-          <article class="finding-row"><span class="finding-number">09</span><div class="finding-title"><h3>Direktori Peserta Didik dan Alumni</h3><span>DIREKTORI</span></div><p>Informasi cukup mudah ditemukan, tetapi penyajian dan navigasinya masih dapat diperbaiki.</p><strong class="finding-score">5,6</strong></article>
-          <article class="finding-row"><span class="finding-number">10</span><div class="finding-title"><h3>Galeri Foto, Video, dan Kegiatan Sekolah</h3><span>GALERI</span></div><p>Galeri dinilai sangat jelas dan sangat mudah ditemukan.</p><strong class="finding-score finding-score-high">6,4</strong></article>
+        <div class="score-summary">
+          <span><b>10/10</b> tugas lulus</span>
+          <span><b>5,5</b> batas kelulusan</span>
+          <span><b>5,6–6,4</b> rentang nilai</span>
         </div>
-        <p class="finding-note"><span aria-hidden="true">i</span> Skala penilaian tidak dicantumkan pada materi sumber; skor ditampilkan apa adanya dan tidak dinormalisasi.</p>
+        <div class="respondent-breakdown">
+          <div class="breakdown-heading">
+            <h3>Rincian skor per responden</h3>
+            <span>Skor SEQ untuk 10 task</span>
+          </div>
+          <p class="table-scroll-hint">Geser tabel ke samping untuk melihat seluruh skor dan rata-rata masing-masing responden.</p>
+          <div class="task-table-wrap">
+            <table class="task-table respondent-table">
+              <thead><tr><th scope="col">Responden</th><th scope="col">TC-01</th><th scope="col">TC-02</th><th scope="col">TC-03</th><th scope="col">TC-04</th><th scope="col">TC-05</th><th scope="col">TC-06</th><th scope="col">TC-07</th><th scope="col">TC-08</th><th scope="col">TC-09</th><th scope="col">TC-10</th><th scope="col">Rata-rata</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Wandi</th><td>7</td><td>7</td><td>7</td><td>6</td><td>7</td><td>7</td><td>5</td><td>4</td><td>7</td><td>7</td><td>6,4</td></tr>
+                <tr><th scope="row">Revan</th><td>5</td><td>6</td><td>6</td><td>6</td><td>5</td><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td><td>5,7</td></tr>
+                <tr><th scope="row">Topan</th><td>6</td><td>6</td><td>5</td><td>6</td><td>5</td><td>5</td><td>6</td><td>6</td><td>5</td><td>7</td><td>5,7</td></tr>
+                <tr><th scope="row">Milton</th><td>4</td><td>6</td><td>5</td><td>4</td><td>6</td><td>5</td><td>4</td><td>6</td><td>4</td><td>6</td><td>5,0</td></tr>
+                <tr><th scope="row">Adit</th><td>6</td><td>7</td><td>6</td><td>6</td><td>6</td><td>5</td><td>7</td><td>6</td><td>6</td><td>7</td><td>6,2</td></tr>
+              </tbody>
+              <tfoot><tr><th scope="row">Rata-rata task</th><td>5,6</td><td>6,4</td><td>5,8</td><td>5,6</td><td>5,8</td><td>5,6</td><td>5,6</td><td>5,6</td><td>5,6</td><td>6,4</td><td>5,8</td></tr></tfoot>
+            </table>
+          </div>
+        </div>
+        <div class="task-table-wrap">
+          <table class="task-table">
+            <thead><tr><th scope="col">No.</th><th scope="col">Skenario tugas</th><th scope="col">Nilai SEQ</th><th scope="col">Status</th></tr></thead>
+            <tbody>
+              <tr><td>01</td><td>Mencari sejarah berdirinya SMAN 1 Lembang</td><td>5,6</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>02</td><td>Mencari visi dan misi sekolah</td><td>6,4</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>03</td><td>Mencari maskot sekolah</td><td>5,8</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>04</td><td>Mencari fasilitas sekolah</td><td>5,6</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>05</td><td>Mencari informasi PPDB</td><td>5,8</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>06</td><td>Mencari data pendaftar PPDB</td><td>5,6</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>07</td><td>Mencari hasil PPDB tahap 1 tahun 2022</td><td>5,6</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>08</td><td>Mencari direktori guru dan tenaga kependidikan</td><td>5,6</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>09</td><td>Mencari direktori peserta didik dan alumni</td><td>5,6</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr><td>10</td><td>Mencari galeri foto, video, dan kegiatan sekolah</td><td>6,4</td><td><span class="pass-badge">Lulus</span></td></tr>
+              <tr class="average-row"><th scope="row" colspan="2">Rata-rata</th><td>5,8</td><td>Lulus</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="finding-note"><span aria-hidden="true">i</span> Perhitungan rata-rata: jumlah nilai sepuluh tugas (58,0) dibagi 10 = 5,8. Batas lulus yang tercantum pada laporan adalah 5,5 dari 7.</p>
+        <div class="task-findings">
+          <h3>Ringkasan temuan</h3>
+          <div class="task-finding-grid">
+            <p><b>Nilai tertinggi — Visi &amp; misi, galeri (6,4).</b> Informasi dinilai sangat mudah ditemukan dan jelas.</p>
+            <p><b>Nilai terendah — Sejarah, fasilitas, data pendaftar, hasil PPDB, direktori (5,6).</b> Tugas lulus, tetapi jalur, lokasi, akses, atau penyajian informasi masih dapat diperjelas.</p>
+            <p><b>Temuan lain — Maskot &amp; informasi PPDB (5,8).</b> Informasi cukup mudah ditemukan; letak atau aksesnya masih berpeluang dibuat lebih jelas.</p>
+          </div>
+        </div>
       </section>
 
-      <section class="recommendations-section content-section" id="recommendations" aria-labelledby="recommendations-heading">
-        <div class="section-label"><span>04</span><span>RECOMMENDATIONS</span></div>
-        <div class="recommendations-heading"><h2 id="recommendations-heading">Perbaikan yang<br><em>memandu langkah berikutnya.</em></h2><p>Prioritas dirangkum dari rekomendasi pada materi evaluasi.</p></div>
+      <section class="recommendations-section content-section" id="solutions" aria-labelledby="solutions-heading">
+        <div class="section-label"><span>05</span><span>SOLUSI PENYELESAIAN MASALAH</span></div>
+        <div class="recommendations-heading"><h2 id="solutions-heading">Dua perubahan menu.<br><em>Satu tujuan: akses lebih mudah.</em></h2><p>Implementasi yang dilakukan berfokus pada dua informasi yang sebelumnya berada di dalam kelompok menu lain.</p></div>
         <div class="recommendation-list">
-          <article class="recommendation-item"><span class="recommendation-number">01</span><div><h3>Perjelas jalur ke data pendaftar PPDB</h3><p>Buat navigasi menuju data pendaftar lebih jelas agar informasi dapat ditemukan dengan lebih cepat.</p><span class="recommendation-tag">AKSES INFORMASI</span></div><span class="recommendation-arrow" aria-hidden="true">↗</span></article>
-          <article class="recommendation-item"><span class="recommendation-number">02</span><div><h3>Jaga struktur navigasi tetap sederhana</h3><p>Pertahankan menu yang konsisten agar pengguna baru tidak perlu membuka terlalu banyak halaman.</p><span class="recommendation-tag">INFORMATION ARCHITECTURE</span></div><span class="recommendation-arrow" aria-hidden="true">↗</span></article>
-          <article class="recommendation-item"><span class="recommendation-number">03</span><div><h3>Susun informasi dengan hierarki yang jelas</h3><p>Gunakan judul, submenu, dan kategori yang mudah dikenali untuk PPDB, sejarah, visi dan misi, fasilitas, serta direktori.</p><span class="recommendation-tag">HIERARKI KONTEN</span></div><span class="recommendation-arrow" aria-hidden="true">↗</span></article>
-          <article class="recommendation-item"><span class="recommendation-number">04</span><div><h3>Tingkatkan visibilitas informasi penting</h3><p>Letakkan informasi yang sering dicari di bagian halaman atau menu yang mudah dikenali pengguna.</p><span class="recommendation-tag">VISIBILITAS</span></div><span class="recommendation-arrow" aria-hidden="true">↗</span></article>
+          <article class="recommendation-item"><span class="recommendation-number">01</span><div><h3>Jadikan Fasilitas menu utama tersendiri</h3><p>Fasilitas dipindahkan dari kelompok Profil menjadi menu mandiri agar pengguna dapat langsung melihat dan memilihnya.</p><span class="recommendation-tag">PROFIL → MENU UTAMA</span></div><span class="recommendation-arrow" aria-hidden="true">↗</span></article>
+          <article class="recommendation-item"><span class="recommendation-number">02</span><div><h3>Jadikan Data Pendaftar PPDB menu utama tersendiri</h3><p>Data pendaftar dikeluarkan dari kelompok PPDB dan ditampilkan sebagai menu mandiri untuk mempersingkat jalur pencarian.</p><span class="recommendation-tag">PPDB → MENU UTAMA</span></div><span class="recommendation-arrow" aria-hidden="true">↗</span></article>
         </div>
-      </section>
-
-      <section class="comparison-section content-section" id="comparison" aria-labelledby="comparison-heading">
-        <div class="section-label"><span>05</span><span>BEFORE / AFTER</span></div>
-        <div class="comparison-heading">
-          <div><h2 id="comparison-heading">Perubahan terlihat<br><em>berdampingan.</em></h2><p>Bandingkan kondisi awal dan hasil perbaikan pada navigasi Profil dan PPDB.</p></div>
-          <div class="comparison-legend"><span class="legend-before"></span> Before <span class="legend-after"></span> After</div>
-        </div>
-        <div class="comparison-board">
-          <div class="comparison-column">
-            <div class="comparison-column-heading"><span>BEFORE</span><small>KONDISI AWAL</small></div>
-            <figure class="comparison-frame">
-              <figcaption><strong>Menu Profil</strong><span>01 / BEFORE</span></figcaption>
-              <img src="assets/school-case-study/before-profile-menu.png" alt="Kondisi awal website sekolah dengan menu Profil terbuka" loading="lazy">
-            </figure>
-            <figure class="comparison-frame">
-              <figcaption><strong>Menu PPDB</strong><span>02 / BEFORE</span></figcaption>
-              <img src="assets/school-case-study/before-ppdb-menu.png" alt="Kondisi awal website sekolah dengan menu PPDB terbuka" loading="lazy">
-            </figure>
+        <div class="solution-comparison">
+          <div class="comparison-heading">
+            <div><h2>Perubahan menu<br><em>sebelum &amp; sesudah.</em></h2><p>Perbandingan menunjukkan Fasilitas dan Data Pendaftar PPDB yang kini berdiri sendiri di navigasi utama.</p></div>
+            <div class="comparison-legend"><span class="legend-before"></span> Sebelum <span class="legend-after"></span> Sesudah</div>
           </div>
-          <div class="comparison-column after-column">
-            <div class="comparison-column-heading"><span>AFTER</span><small>HASIL PERBAIKAN</small></div>
-            <figure class="comparison-frame after-frame">
-              <figcaption><strong>Menu Profil</strong><span>01 / AFTER</span></figcaption>
-              <img src="assets/school-case-study/after-profile-menu.png" alt="Hasil perbaikan website sekolah dengan menu Profil terbuka" loading="lazy">
-            </figure>
-            <figure class="comparison-frame after-frame">
-              <figcaption><strong>Menu PPDB</strong><span>02 / AFTER</span></figcaption>
-              <img src="assets/school-case-study/after-ppdb-menu.png" alt="Hasil perbaikan website sekolah pada halaman hasil PPDB Tahap 1" loading="lazy">
-            </figure>
+          <div class="comparison-board">
+            <div class="comparison-column">
+              <div class="comparison-column-heading"><span>SEBELUM</span><small>KONDISI AWAL</small></div>
+              <figure class="comparison-frame">
+                <figcaption><strong>Fasilitas di dalam Profil</strong><span>01 / BEFORE</span></figcaption>
+                <img src="assets/school-case-study/before-profile-menu.png" alt="Tampilan awal menu Profil pada website SMA Negeri 1 Lembang" loading="lazy">
+              </figure>
+              <figure class="comparison-frame">
+                <figcaption><strong>Data pendaftar di dalam PPDB</strong><span>02 / BEFORE</span></figcaption>
+                <img src="assets/school-case-study/before-ppdb-menu.png" alt="Tampilan awal menu PPDB pada website SMA Negeri 1 Lembang" loading="lazy">
+              </figure>
+            </div>
+            <div class="comparison-column after-column">
+              <div class="comparison-column-heading"><span>SESUDAH</span><small>HASIL REDESIGN</small></div>
+              <figure class="comparison-frame after-frame">
+                <figcaption><strong>Fasilitas sebagai menu mandiri</strong><span>01 / AFTER</span></figcaption>
+                <img src="assets/school-case-study/after-profile-menu.png" alt="Tampilan menu Profil setelah redesign pada website SMA Negeri 1 Lembang" loading="lazy">
+              </figure>
+              <figure class="comparison-frame after-frame">
+                <figcaption><strong>Data pendaftar sebagai menu mandiri</strong><span>02 / AFTER</span></figcaption>
+                <img src="assets/school-case-study/after-ppdb-menu.png" alt="Tampilan menu PPDB setelah redesign pada website SMA Negeri 1 Lembang" loading="lazy">
+              </figure>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="takeaway-section content-section" id="takeaway" aria-labelledby="takeaway-heading">
-        <div class="section-label"><span>06</span><span>TAKEAWAY</span></div>
+      <section class="priority-section content-section" id="priority" aria-labelledby="priority-heading">
+        <div class="section-label"><span>06</span><span>AFINITY DIAGRAM / PRIORITAS</span></div>
+        <div class="priority-heading">
+          <div><h2 id="priority-heading">Kelompokkan masalah.<br><em>Kerjakan yang paling berdampak.</em></h2><p>Pengelompokan ini menyintesis ringkasan temuan dalam laporan, bukan kutipan atau catatan mentah responden.</p></div>
+          <span class="priority-note">PRIORITAS USULAN</span>
+        </div>
+        <div class="affinity-board">
+          <article class="affinity-cluster">
+            <div class="cluster-heading"><span>01</span><div><small>KELOMPOK TEMUAN</small><h3>Jalur navigasi</h3></div></div>
+            <p>Pengguna perlu lebih mudah mengetahui ke mana harus melangkah untuk mencapai informasi.</p>
+            <ul><li>Data pendaftar PPDB — 5,6</li><li>Hasil PPDB tahap 1 — 5,6</li><li>Sejarah &amp; direktori — 5,6</li></ul>
+            <span class="priority-chip priority-high">PRIORITAS 1 · TINGGI</span>
+          </article>
+          <article class="affinity-cluster">
+            <div class="cluster-heading"><span>02</span><div><small>KELOMPOK TEMUAN</small><h3>Hierarki &amp; visibilitas</h3></div></div>
+            <p>Konten penting perlu memiliki lokasi, label, dan susunan yang lebih mudah dipindai.</p>
+            <ul><li>Fasilitas sekolah — 5,6</li><li>Direktori peserta didik &amp; alumni — 5,6</li><li>Letak informasi maskot — 5,8</li></ul>
+            <span class="priority-chip priority-medium">PRIORITAS 2 · MENENGAH</span>
+          </article>
+          <article class="affinity-cluster">
+            <div class="cluster-heading"><span>03</span><div><small>KELOMPOK TEMUAN</small><h3>Konsistensi &amp; akses cepat</h3></div></div>
+            <p>Menu yang konsisten dan akses langsung membantu pengguna menemukan konten tanpa banyak langkah.</p>
+            <ul><li>Akses informasi PPDB — 5,8</li><li>Jaga struktur menu tetap sederhana</li><li>Visi-misi &amp; galeri sudah kuat — 6,4</li></ul>
+            <span class="priority-chip priority-next">PRIORITAS 3 · PEMANTAPAN</span>
+          </article>
+        </div>
+        <p class="priority-footnote">Urutan prioritas merupakan usulan tindak lanjut berdasarkan rekomendasi laporan dan nilai tugas; laporan tidak mencantumkan matriks prioritas formal.</p>
+      </section>
+
+      <section class="design-section content-section" id="design" aria-labelledby="design-heading">
+        <div class="section-label"><span>07</span><span>PERANCANGAN MOCKUP &amp; PROTOTYPE</span></div>
+        <div class="design-heading">
+          <div><h2 id="design-heading">Rancangan berangkat<br><em>dari jalur yang diperjelas.</em></h2><p>Contoh wireframe konseptual untuk menerjemahkan rekomendasi navigasi ke bentuk antarmuka.</p></div>
+          <span class="concept-badge">KONSEP · BUKAN HASIL FINAL</span>
+        </div>
+        <div class="concept-board">
+          <div class="concept-browser">
+            <div class="browser-bar"><span></span><span></span><span></span><small>SMAN 1 LEMBANG / USULAN STRUKTUR</small></div>
+            <div class="concept-nav"><b>SMAN 1 <i>LEMBANG</i></b><span>Profil</span><span>Akademik</span><span>Fasilitas</span><span>PPDB <b class="nav-chevron">⌄</b></span><span>Data Pendaftar PPDB</span><span>Direktori</span><span>Galeri</span></div>
+            <div class="concept-content">
+              <div class="concept-page-title"><small>PERUBAHAN NAVIGASI</small><h3>Informasi lebih mudah dijangkau</h3><p>Dua menu penting ditampilkan langsung di navigasi utama.</p></div>
+              <div class="concept-cards concept-cards-two">
+                <article><span>MENU MANDIRI 01</span><b>Fasilitas</b><i>Dipindahkan dari kelompok Profil</i></article>
+                <article><span>MENU MANDIRI 02</span><b>Data Pendaftar PPDB</b><i>Dipindahkan dari kelompok PPDB</i></article>
+              </div>
+            </div>
+          </div>
+          <div class="concept-caption"><span>USULAN ANTARMUKA</span><p>Menu PPDB konsisten, label spesifik, dan pintasan ke data pendaftar serta hasil seleksi.</p></div>
+        </div>
+        <div class="prototype-status">
+          <span class="prototype-icon" aria-hidden="true">↗</span>
+          <div>
+            <strong>Mockup dan prototype interaktif di Figma</strong>
+            <p>Wireframe di atas merangkum arah perbaikan menu; buka file desain atau prototype untuk melihat rancangan website sekolah.</p>
+            <div class="prototype-actions">
+              <a class="prototype-button" href="https://www.figma.com/design/9gfjhnZruHwutriwpT872J/mockup-yuda?node-id=0-1&amp;m=dev&amp;t=o5ZyMCiv6JbD2y4I-1" target="_blank" rel="noopener noreferrer">Lihat Mockup Yuda <span aria-hidden="true">↗</span></a>
+              <a class="prototype-button" href="https://www.figma.com/proto/9gfjhnZruHwutriwpT872J/mockup-yuda?node-id=85-848&amp;t=w4HE1VTmU92abw7t-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=90%3A2090" target="_blank" rel="noopener noreferrer">Lihat Prototype <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="retest-section content-section" id="retest" aria-labelledby="retest-heading">
+        <div class="section-label"><span>08</span><span>HASIL PENGUJIAN ULANG</span></div>
+        <div class="retest-heading">
+          <div><h2 id="retest-heading">Dua perubahan menu.<br><em>Skor SEQ meningkat.</em></h2><p>Pengujian ulang melibatkan 5 responden untuk mengevaluasi akses ke Fasilitas dan Data Pendaftar PPDB.</p></div>
+          <span class="retest-status-badge">2/2 TASK LULUS</span>
+        </div>
+        <div class="retest-notice"><strong>Rata-rata SEQ retest: 6,0 dari 7.</strong><p>TC-04 dan TC-06 masing-masing meningkat 0,4 poin dari skor awal 5,6, dan melewati batas kelulusan 5,5.</p></div>
+        <h3 class="retest-subheading">Analisis perubahan berdasarkan rancangan</h3>
+        <div class="retest-change-grid">
+          <article class="retest-change">
+            <span>PERUBAHAN 01</span>
+            <h4>Fasilitas sekolah</h4>
+            <p class="menu-path"><del>Profil <i>→</i> Fasilitas</del><b>Menu utama: Fasilitas</b></p>
+            <p>Tujuan perubahan: mengurangi langkah untuk menemukan informasi fasilitas.</p>
+          </article>
+          <article class="retest-change">
+            <span>PERUBAHAN 02</span>
+            <h4>Data pendaftar PPDB</h4>
+            <p class="menu-path"><del>PPDB <i>→</i> Data Pendaftar</del><b>Menu utama: Data Pendaftar PPDB</b></p>
+            <p>Tujuan perubahan: membuat akses ke data pendaftar terlihat tanpa membuka submenu PPDB.</p>
+          </article>
+        </div>
+        <h3 class="retest-subheading">Rekap hasil setiap task</h3>
+        <div class="task-table-wrap retest-table-wrap">
+          <table class="task-table retest-table">
+            <thead><tr><th scope="col">Task</th><th scope="col">Skenario evaluasi</th><th scope="col">SEQ awal</th><th scope="col">SEQ ulang</th><th scope="col">Hasil</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">TC-04</th><td>Temukan informasi fasilitas sekolah melalui menu navigasi.</td><td>5,6</td><td>6,0</td><td><span class="pass-badge">Lulus · +0,4</span></td></tr>
+              <tr><th scope="row">TC-06</th><td>Temukan data pendaftar PPDB melalui menu navigasi.</td><td>5,6</td><td>6,0</td><td><span class="pass-badge">Lulus · +0,4</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="retest-criteria">
+          <h3>Ringkasan hasil</h3>
+          <ul>
+            <li>Nilai 6,0 merupakan rata-rata SEQ dari 5 responden pada masing-masing task.</li>
+            <li>TC-04 (Fasilitas) meningkat dari 5,6 menjadi 6,0.</li>
+            <li>TC-06 (Data Pendaftar PPDB) meningkat dari 5,6 menjadi 6,0.</li>
+          </ul>
+          <p>Kedua task melampaui batas kelulusan 5,5 pada skala SEQ 1–7.</p>
+        </div>
+      </section>
+
+      <section class="takeaway-section content-section" id="conclusion" aria-labelledby="conclusion-heading">
+        <div class="section-label"><span>09</span><span>PENUTUP / KESIMPULAN</span></div>
         <div class="takeaway-grid">
-          <h2 id="takeaway-heading">Informasi yang baik<br>juga perlu <em>mudah dicapai.</em></h2>
-          <div><p>Temuan ini menunjukkan area perbaikan yang spesifik: pendekkan jalur menuju informasi PPDB, gunakan navigasi yang konsisten, dan buat isi penting lebih terlihat.</p><p class="source-note">Catatan: materi sumber tidak mencantumkan nama sekolah, skala skor, atau metode pengambilan nilai. Studi kasus ini hanya merangkum temuan dan rekomendasi yang terlihat.</p><a class="back-to-demo" href="index.html#projects">Kembali ke daftar project <span aria-hidden="true">↗</span></a></div>
+          <h2 id="conclusion-heading">Hasil yang baik<br>tetap bisa <em>ditingkatkan.</em></h2>
+          <div>
+            <p>Dengan lima responden dan sepuluh tugas, website memperoleh rata-rata SEQ 5,8 dari 7. Seluruh tugas melewati batas kelulusan 5,5. Nilai ini menunjukkan informasi secara umum cukup mudah ditemukan, tetapi tugas bernilai 5,6 menandai peluang perbaikan paling nyata.</p>
+            <p>Redesign memisahkan menu Fasilitas dari Profil dan Data Pendaftar PPDB dari kelompok PPDB. Pada pengujian ulang dengan 5 responden, kedua task memperoleh rata-rata SEQ 6,0—naik 0,4 poin dari skor awal dan melampaui batas lulus.</p>
+            <p class="source-note">Sumber data: laporan SEQ awal, perhitungan responden, dokumentasi, rancangan, dan hasil pengujian ulang yang disampaikan.</p>
+            <a class="back-to-demo" href="index.html#projects">Kembali ke daftar project <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </section>
 
-      <footer class="case-footer"><a href="index.html#home">Yuda Muhamad Rismawan</a><span>STUDI KASUS / EVALUASI WEBSITE SEKOLAH</span><a href="#overview">KEMBALI KE ATAS ↑</a></footer>
+      <footer class="case-footer"><a href="index.html#home">Yuda Muhamad Rismawan</a><span>STUDI KASUS / USABILITY TESTING SEQ</span><a href="#background">KEMBALI KE ATAS ↑</a></footer>
     </main>
   </div>
 </body>
